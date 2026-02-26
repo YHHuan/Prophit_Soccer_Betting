@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Model checkpoints (large binary files)
+checkpoints/
+*.pkl
+*.h5
+*.keras
+
+# Downloaded league data
+Leagues/
+*.csv
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
